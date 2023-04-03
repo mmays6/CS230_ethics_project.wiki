@@ -23,7 +23,7 @@ Here at Big Brother, our success is defined by the ethics we follow and the trus
 **Following Our Code of Conduct.**  With every decision we make, we must read through this code of ethics and ask ourselves the following question: Is this decision consistent with our values?  If the answer to this question is ever no, the decision must be abandoned or reworked, until we can be sure it is in line with our values.
 
 ***
-Board Members.  In addition to the founding members, we have chosen a number of qualified individuals who we would like on our Board of Ethics Advisory Team to lead the company in following these guidelines:
+**Board Members.**  In addition to the founding members, we have chosen a number of qualified individuals who we would like on our Board of Ethics Advisory Team to lead the company in following these guidelines:
 
 *  **Edward Snowden:** Possibly the most well known name in online privacy, Snowden’s integrity made him give up his life in the United States to inform Americans on how their data is being used by the government.  Big Brother values integrity greatly, and Snowden would make a great addition to the ethics board for this reason, even if it means communicating with him internationally.
 
