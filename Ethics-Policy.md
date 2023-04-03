@@ -25,14 +25,8 @@ Here at Big Brother, our success is defined by the ethics we follow and the trus
 ***
 Board Members.  In addition to the founding members, we have chosen a number of qualified individuals who we would like on our Board of Ethics Advisory Team to lead the company in following these guidelines:
 
-***
+*  **Edward Snowden:** Possibly the most well known name in online privacy, Snowden’s integrity made him give up his life in the United States to inform Americans on how their data is being used by the government.  Big Brother values integrity greatly, and Snowden would make a great addition to the ethics board for this reason, even if it means communicating with him internationally.
 
-> Edward Snowden: Possibly the most well known name in online privacy, Snowden’s integrity made him give up his life in the United States to inform Americans on how their data is being used by the government.  Big Brother values integrity greatly, and Snowden would make a great addition to the ethics board for this reason, even if it means communicating with him internationally.
+*  **Jack Dorsey:** As the founder of Twitter, Dorsey has a lot of experience with managing ethics regarding user data and privacy.  This experience would be something the Big Brother could use, especially when it comes to ethics and privacy.
 
-***
-
-> Jack Dorsey: As the founder of Twitter, Dorsey has a lot of experience with managing ethics regarding user data and privacy.  This experience would be something the Big Brother could use, especially when it comes to ethics and privacy.
-
-***
-
-> Susan Wojcicki: Former CEO of Youtube Susan Wojcicki did an excellent job managing company user relations while she worked for Google, and her expertise in guiding an innovative new tech idea would be invaluable to Big Brother.
+*  **Susan Wojcicki:** Former CEO of Youtube Susan Wojcicki did an excellent job managing company user relations while she worked for Google, and her expertise in guiding an innovative new tech idea would be invaluable to Big Brother.
