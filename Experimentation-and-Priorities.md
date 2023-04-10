@@ -1,0 +1,14 @@
+**Experimentation:**  Our strategy for experimentation includes three main objectives to test in order to increase our growth as a new company and spread awareness of our existence. These objectives are to search for small conventions and free school programs to partake in, to take contracts with bigger companies and government agencies, and to create a VPN system and a service of private tutoring on data safety. We will observe the effects of these three objectives on our company to see which was more successful in increasing the growth and popularity of our company all within a 30-day period.
+
+***
+
+* **The first objective** will be to find events and school programs. We will search for upcoming events online and check schools locally on their web pages for possible free open programs. In these events and programs we will explain what our product is and how it works, then allow people to test the product by having them use our own malware to see the response our product takes to combat it. We will use reviews from surveys at the end to determine the product’s popularity, as well as whether or not people make a commitment to a subscription with us.
+
+* **The second objective** will be to find a well-known company such as DELL or a government agency willing to make contracts with our company. This will be done by building a repertoire and the introduction of a 90-day trial for our product. Upon finding a company or agency willing to make a contract, the influence of the contract on our company will be shown by the amount of customers we gain and tech companies that are willing to work with us.  Further, we can interview people we meet at the events mentioned above and, through a series of questions, determine if being associated with well-known companies and agencies has a measurable positive effect on first impressions from people.
+
+
+* **The final objective** to test is the popularity of the VPN system we will implement and the private tutoring service that will be offered. The growth impact from these services will be measured by the amount of people who buy our product after the VPN system is added combined with the amount of people who register for our private tutoring service. People who receive this tutoring service will also have a representative follow up with them at a later date to see if they feel safer as a result of the help they received. These metrics will be analyzed against users who did not receive our tutoring service to determine if it is something that we should offer.
+
+***
+
+**Our Priorities:**  Hitting the ground running is our main priority, and we need as much feedback as early as we can get it.  For this reason, first and foremost, we must attend local programs and meetups to get to know the community.  Afterwards, we can worry about receiving and managing large contracts, as well as implementing new features.
